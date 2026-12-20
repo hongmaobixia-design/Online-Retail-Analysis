@@ -1,4 +1,4 @@
-**# Online Retail E-commerce Data Analysis
+# Online Retail E-commerce Data Analysis
 
 基于 Python 与 Power BI 的电商销售及客户行为分析项目
 
