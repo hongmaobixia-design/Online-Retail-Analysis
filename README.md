@@ -162,8 +162,6 @@ Ecommerce_Analysis/
 │
 ├── data/
 │   ├── Online Retail.xlsx
-│   ├── Online Retail.csv
-│   ├── online_retail_clean.csv
 │   ├── customer_sales.csv
 │   └── customer_rfm.csv
 │
